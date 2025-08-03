@@ -1,0 +1,46 @@
+# pubspec.yaml
+name: likhit_fah
+description: A new Flutter project for Likhit Fah game with MySQL Backend.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flame: ^1.29.0
+  video_player: ^2.8.1
+  http: ^1.2.1 # ✅ เพิ่ม http package สำหรับการเรียก API
+  shared_preferences: ^2.2.3 # ✅ เพิ่ม shared_preferences สำหรับเก็บ Token/User ID (ง่ายกว่า Firestore)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  # เนื่องจากเราไม่ใช้ Firebase Authentication แล้ว จึงลบ package ที่เกี่ยวข้องกับการ Test Firebase ออก
+  # firebase_auth_mocks: ^0.13.0
+  # fake_cloud_firestore: ^2.5.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # สำหรับ Assets วิดีโอ - ตรวจสอบให้แน่ใจว่ามีไฟล์ background_login.mp4 ในโฟลเดอร์ assets/videos/
+    - assets/videos/background_login.mp4
+    - assets/images/   # เพิ่มบรรทัดนี้เพื่อรวมโฟลเดอร์ images ทั้งหมด
+    # หากคุณมีไฟล์รูปภาพแต่ละไฟล์ที่ต้องการระบุโดยตรง (ไม่แนะนำสำหรับหลายไฟล์)
+    # - assets/images/พระเอก2D.jpg
+    # - assets/images/นางเอก2D.jpg
+    # - assets/images/ที่1 2D.jpg
+    # - assets/images/ที่2.jpg
+    # - assets/images/ที่3.jpg
+    # - assets/images/chapter1_background.jpg
+    # - assets/images/chapter2_background.jpg
+    # - assets/images/chapter3_background.jpg
+    # - assets/images/chapter4_background.jpg
+    # - assets/images/chapter5_background.jpg
+    # - assets/images/chapter6_background.jpg
+    # - assets/images/chapter7_background.jpg
